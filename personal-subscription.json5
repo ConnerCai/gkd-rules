@@ -1,7 +1,7 @@
 {
   "id": 2026102401,
   "name": "个人广告补充规则",
-  "version": 9,
+  "version": 10,
   "apps": [
     {
       "id": "com.jin10",
@@ -120,6 +120,19 @@
                 "com.sankuai.meituan.takeoutnew.ui.page.boot.SplashAdActivity"
               ],
               "matches": "[id=\"com.sankuai.meituan.takeoutnew:id/ll_skip\"][clickable=true][visibleToUser=true]"
+            }
+          ]
+        },
+        {
+          "key": 10002,
+          "name": "广告弹窗-关闭促销弹窗",
+          "rules": [
+            {
+              "key": 0,
+              "activityIds": [
+                "com.sankuai.waimai.business.page.homepage.MainActivity"
+              ],
+              "matches": "[id=\"android:id/content\"] > android.widget.FrameLayout > [id=\"com.sankuai.meituan.takeoutnew:id/module_view\"] > [id=\"com.sankuai.meituan.takeoutnew:id/module_container\"] > android.widget.FrameLayout > android.widget.FrameLayout > android.widget.FrameLayout[clickable=true] > android.widget.FrameLayout[childCount=2] > android.widget.FrameLayout[index=1][clickable=true] > android.widget.ImageView"
             }
           ]
         }
